@@ -16,6 +16,7 @@
 
 | Start with a question | Open the resource |
 |---|---|
+| How do we calculate the score? | [AI Value Index in Python](https://github.com/thinkingforwardai/ai-value-index) |
 | Which workflows are worth testing? | [Industry use cases](https://github.com/thinkingforwardai/ai-industry-use-cases) |
 | What will the executive team measure? | [KPI library](https://github.com/thinkingforwardai/enterprise-ai-kpi-library) |
 | Which system needs to make the decision? | [Reference architectures](https://github.com/thinkingforwardai/enterprise-ai-architecture) |
