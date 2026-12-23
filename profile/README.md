@@ -2,43 +2,35 @@
   <img src="./assets/thinking-forward-banner.png" width="100%" alt="Thinking Forward — Enterprise AI. Strategy, Engineering, Delivery." />
 </a>
 
-### We make AI work inside your business.
+# Enterprise AI research and engineering
 
-**Thinking Forward** is an enterprise AI practice combining **strategy, architecture, engineering and hands-on delivery**. We identify where AI can create measurable value, build agents and workflows into existing systems, and train teams to operate what we deliver.
+[Jakub Polec](https://jakubpolec.com/) ([@jpolec](https://github.com/jpolec)) leads Thinking Forward in Dubai. We work with business and engineering teams to select AI pilots, connect them to existing systems and measure the result.
 
-Our senior practitioners work across the full journey — **from business problem to working implementation and handover.**
+## The Enterprise AI Value Playbook 2027
 
-## What we do
+**90 use cases across nine industries.** Each example connects an operating problem to a decision owner, a KPI and a way to test financial value. Change the editorial assumptions to see whether your shortlist changes. The examples contain no measured client results.
 
-**AI strategy & architecture**  
-Assess opportunities, define the business case, prioritise use cases and design the architecture for implementation.
+[Interactive report](https://thinkingforward.ai/value-2027/) · [PDF](https://thinkingforward.ai/value-2027/playbook.pdf) · [Hugging Face](https://huggingface.co/datasets/jpolec/enterprise-ai-value-index-2027) · [Kaggle](https://www.kaggle.com/datasets/jakubpolec/enterprise-ai-value-index-2027)
 
-**Agentic AI & systems engineering**  
-Build and integrate AI agents, automation and multi-step workflows using approved data, APIs, enterprise tools and MCP where appropriate.
+## Featured repositories
 
-**Evaluation, controls & delivery**  
-Test real workflows for quality and failure modes; design access controls, human approvals, observability and operating procedures.
+| Start with a question | Open the resource |
+|---|---|
+| Which workflows are worth testing? | [Industry use cases](https://github.com/thinkingforwardai/ai-industry-use-cases) |
+| What will the executive team measure? | [KPI library](https://github.com/thinkingforwardai/enterprise-ai-kpi-library) |
+| Which system needs to make the decision? | [Reference architectures](https://github.com/thinkingforwardai/enterprise-ai-architecture) |
+| Who can approve a release? | [Governance framework](https://github.com/thinkingforwardai/ai-governance-framework) |
+| Which evidence should I read first? | [Awesome Enterprise AI](https://github.com/thinkingforwardai/awesome-enterprise-ai) |
+| Can my assistant query these examples locally? | [Thinking Forward MCP](https://github.com/thinkingforwardai/thinkingforward-mcp) |
 
-**Training & team enablement**  
-Deliver practical executive and engineering workshops, reusable Agent Skills, documentation and knowledge transfer.
+## From a first estimate to a pilot
 
-## How we work
+Check [readiness](https://github.com/thinkingforwardai/enterprise-ai-readiness), estimate [payback](https://github.com/thinkingforwardai/ai-roi-calculator) and set a [deployment plan](https://github.com/thinkingforwardai/ai-deployment-playbook). Use the [agent evaluation tool](https://github.com/thinkingforwardai/ai-agent-evaluation) to compare traces with expected actions.
 
-**Discover → Design → Build & Integrate → Evaluate → Enable**
-
-Our approach is built around deliverables, not slide decks: a clearly scoped use case, working technology, evidence from testing, documented limitations and an accountable owner on the client's side. The exact deliverables depend on the agreed project scope.
-
-## Open engineering & research
-
-We publish selected research, tools and reference architectures to make applied AI engineering easier to inspect and reproduce.
-
-**[UAE Business Skills](https://github.com/thinkingforwardai/uae-business-skills)**  
-Research into UAE government-service information, public APIs, community MCP servers, entity relationships and multi-step Agent Skills. The current work is a research foundation; proposed workflows are not automatically released or authorised government integrations.
-
-Our broader Open Labs work will explore the same methods for enterprise workflows and additional GCC markets, including Saudi Arabia and Qatar.
+Our [UAE Business Skills](https://github.com/thinkingforwardai/uae-business-skills) project explores public service information and multi-step workflows. The research does not confer authority to transact with government systems.
 
 ## Work with us
 
-**[Website](https://thinkingforward.ai/)** · **[Corporate AI Training](https://thinkingforward.ai/trainings/)** · **[Explore our repositories](https://github.com/orgs/thinkingforwardai/repositories)** · **[Email us](mailto:office@thinkingforward.ai)**
+We advise on AI strategy, build supervised workflows and train the people who will operate them. Our delivery work covers architecture, integration, evaluation and handover across the Middle East and Europe.
 
-*Senior-led AI strategy, engineering and delivery · Middle East & Europe*
+[Consulting and delivery](https://github.com/thinkingforwardai/ai-services) · [Training](https://thinkingforward.ai/trainings/) · [Research](https://thinkingforward.ai/knowledge/) · [Contact](mailto:office@thinkingforward.ai)
